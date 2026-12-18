@@ -98,7 +98,8 @@ service.combine.getBalance(for: address)
     .store(in: &cancellables)
 ```
 
-## Functions
+### Service methods
+
 See [ZilliqaService.swift](https://github.com/Sajjon/Zesame/blob/main/Sources/Zesame/Services/ZilliqaService.swift) for the full surface. A snapshot of the async protocol:
 ```swift
 public protocol ZilliqaService {
