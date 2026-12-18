@@ -25,7 +25,8 @@ Zesame uses Protocol Buffers to package signed transactions. Requests to the Zil
 
 [SwiftProtobuf](https://github.com/apple/swift-protobuf) provides the code generator and the Swift runtime.
 
-### Install protobuf
+### Install the code generator
+
 #### `protoc-gen-swift`
 This program is used only for generating our swift files from our `.proto` files and we install this program using [brew](https://brew.sh/) (it can also be manually downloaded and built). 
 
