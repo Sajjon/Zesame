@@ -65,7 +65,8 @@ The generated [messages.pb.swift](Sources/Zesame/Models/Protobuf/messages.pb.swi
 
 Zesame uses Apple’s `CryptoKit` and `CommonCrypto` for hashing, symmetric encryption and keystore key derivation.
 
-# API
+## API
+
 ## Async/await and Combine
 The primary surface is `async`/`await` on `ZilliqaService`. A Combine bridge is exposed via `ZilliqaServiceReactive` on types that conform to `CombineCompatible` (including `DefaultZilliqaService`), returning `AnyPublisher<_, Zesame.Error>`.
 
