@@ -55,7 +55,8 @@ protoc --swift_opt=Visibility=Public --swift_out=. Sources/Zesame/Models/Protobu
 
 The generated [messages.pb.swift](Sources/Zesame/Models/Protobuf/messages.pb.swift) sits alongside [messages.proto](Sources/Zesame/Models/Protobuf/messages.proto).
 
-# Dependencies
+## Dependencies
+
 All dependencies live in [Package.swift](https://github.com/Sajjon/Zesame/blob/main/Package.swift):
 
 - [K1](https://github.com/Sajjon/K1) — secp256k1 key generation, ECDSA and Schnorr signatures (backed by libsecp256k1).
