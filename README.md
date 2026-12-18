@@ -123,6 +123,6 @@ public protocol ZilliqaService {
 
 Look up Zilliqa addresses and transactions on [ViewBlock](https://viewblock.io/zilliqa/).
 
-# License
+## License
 
 **Zesame** is released under the [MIT License](LICENSE).
