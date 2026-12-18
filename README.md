@@ -20,7 +20,7 @@ Run the tests with compiler optimizations enabled to reduce execution time.
 swift test -Xswiftc -O
 ```
 
-## Protobuf
+## Transaction encoding
 Zesame uses the JSON-RPC API and not the protobuf API, however, for the packaging of the transaction we need to use protobuf. Please note that protocol buffers is **only** used for the *packaging of the transaction*, it is not used at all for any communication with the API. All data is sent as JSON to the JSON-RPC API.
 
 We use the [apple/swift-protobuf](https://github.com/apple/swift-protobuf) project for protocol buffers, and it is important to note the two different programs associated with swift protobuf:
