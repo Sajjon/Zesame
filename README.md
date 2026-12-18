@@ -8,7 +8,7 @@ It uses the Swift 6.1 toolchain in Swift 5 language mode. You can create and res
 
 Zesame delegates signature operations to [K1](https://github.com/Sajjon/K1), which uses `libsecp256k1`. Zesame uses Zilliqa’s [JSON-RPC API](https://apidocs.zilliqa.com/#introduction).
 
-# Getting started
+## Getting started
 
 SPM will install all dependencies, either when run from terminal, or when Xcode gets opened. To run tests it is recommended to use optimisation flag, otherwise it takes quite a bit of time to run them:
 
