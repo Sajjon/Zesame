@@ -6,7 +6,7 @@ Zesame is an *unofficial* Swift SDK for Zilliqa.
 
 It uses the Swift 6.1 toolchain in Swift 5 language mode. You can create and restore wallets, sign transactions and broadcast them to the network.
 
-Zesame delegates signature operations to [K1](https://github.com/Sajjon/K1), which uses `libsecp256k1`. This SDK uses Zilliqas [JSON-RPC API](https://apidocs.zilliqa.com/#introduction)
+Zesame delegates signature operations to [K1](https://github.com/Sajjon/K1), which uses `libsecp256k1`. Zesame uses Zilliqa’s [JSON-RPC API](https://apidocs.zilliqa.com/#introduction)
 
 # Getting started
 
