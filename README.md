@@ -119,7 +119,8 @@ public protocol ZilliqaService {
 }
 ```
 
-# Explorer
+## Block explorer
+
 While developing it might be useful for you to use the [Zilliqa explorer](http://viewblock.io/zilliqa/)
 
 # License
