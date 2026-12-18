@@ -87,6 +87,8 @@ do {
 
 ### Fetch a balance with Combine
 
+Keep the subscription in a `Set<AnyCancellable>` named `cancellables`.
+
 ```swift
 service.combine.getBalance(for: address)
     .sink(
