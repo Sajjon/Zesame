@@ -121,7 +121,7 @@ public protocol ZilliqaService {
 
 ## Block explorer
 
-While developing it might be useful for you to use the [Zilliqa explorer](http://viewblock.io/zilliqa/)
+Look up Zilliqa addresses and transactions on [ViewBlock](https://viewblock.io/zilliqa/).
 
 # License
 
