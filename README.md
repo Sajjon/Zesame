@@ -60,7 +60,7 @@ The generated [messages.pb.swift](Sources/Zesame/Models/Protobuf/messages.pb.swi
 [Package.swift](Package.swift) declares three external dependencies.
 
 - [K1](https://github.com/Sajjon/K1) — secp256k1 key generation, ECDSA and Schnorr signatures (backed by libsecp256k1).
-- [BigInt](https://github.com/attaswift/BigInt) — arbitrary-precision integer math used across amounts and gas.
+- [BigInt](https://github.com/attaswift/BigInt) — arbitrary-precision integer math for amounts and gas calculations.
 - [swift-protobuf](https://github.com/apple/swift-protobuf) — only for packaging signed transactions; the wire protocol itself remains JSON-RPC.
 
 Hashing, symmetric crypto, and keystore KDFs are provided by Apple's `CryptoKit` and `CommonCrypto`, so there is no third-party crypto dependency beyond K1.
