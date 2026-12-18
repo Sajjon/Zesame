@@ -69,7 +69,7 @@ Zesame uses Apple’s `CryptoKit` and `CommonCrypto` for hashing, symmetric encr
 
 ### Service interfaces
 
-The primary surface is `async`/`await` on `ZilliqaService`. A Combine bridge is exposed via `ZilliqaServiceReactive` on types that conform to `CombineCompatible` (including `DefaultZilliqaService`), returning `AnyPublisher<_, Zesame.Error>`.
+The `ZilliqaService` protocol exposes asynchronous methods. A Combine bridge is exposed via `ZilliqaServiceReactive` on types that conform to `CombineCompatible` (including `DefaultZilliqaService`), returning `AnyPublisher<_, Zesame.Error>`.
 
 ### Async/await
 ```swift
