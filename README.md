@@ -29,7 +29,7 @@ Zesame uses Protocol Buffers to package signed transactions. Requests to the Zil
 
 The `protoc-gen-swift` plugin generates Swift source files from `.proto` definitions.
 
-Follow [installation instructions using brew here](https://github.com/apple/swift-protobuf#alternatively-install-via-homebrew). 
+Follow the [Homebrew instructions](https://github.com/apple/swift-protobuf#alternatively-install-via-homebrew) to install the plugin.
 ```sh
 brew install swift-protobuf
 ```
