@@ -45,7 +45,7 @@ protoc --swift_out=. my.proto
 
 Swift Package Manager supplies the `SwiftProtobuf` module used by the generated code.
 
-### Use protobuf
+### Regenerate the transaction messages
 
 Stand in the root of the project and run:
 
