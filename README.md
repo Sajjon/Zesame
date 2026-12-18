@@ -43,7 +43,7 @@ protoc --swift_out=. my.proto
 
 ### SwiftProtobuf runtime
 
-In order to make use of our generated `.pb.swift` files we need to include the `SwiftProtobuf` library, which is installed through SPM.
+Swift Package Manager supplies the `SwiftProtobuf` module used by the generated code.
 
 ### Use protobuf
 
