@@ -47,7 +47,7 @@ Swift Package Manager supplies the `SwiftProtobuf` module used by the generated 
 
 ### Regenerate the transaction messages
 
-Stand in the root of the project and run:
+From the repository root, run the following command.
 
 ```sh
 protoc --swift_opt=Visibility=Public --swift_out=. Sources/Zesame/Models/Protobuf/messages.proto
