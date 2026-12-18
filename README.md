@@ -35,7 +35,7 @@ Follow the [Homebrew instructions](https://github.com/apple/swift-protobuf#alter
 brew install swift-protobuf
 ```
 
-After this is done we can generate `.pb.swift` files using
+For example, to generate Swift code for a file named `my.proto`, run the following command.
 
 ```sh
 $ protoc --swift_out=. my.proto
