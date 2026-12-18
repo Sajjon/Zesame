@@ -23,7 +23,7 @@ swift test -Xswiftc -O
 ## Transaction encoding
 Zesame uses Protocol Buffers to package signed transactions. Requests to the Zilliqa JSON-RPC API use JSON.
 
-We use the [apple/swift-protobuf](https://github.com/apple/swift-protobuf) project for protocol buffers, and it is important to note the two different programs associated with swift protobuf:
+[SwiftProtobuf](https://github.com/apple/swift-protobuf) provides the code generator and the Swift runtime.
 
 ### Install protobuf
 #### `protoc-gen-swift`
