@@ -73,6 +73,8 @@ The `ZilliqaService` protocol exposes asynchronous methods. A Combine bridge is 
 
 ### Fetch a balance with async/await
 
+The example assumes an existing `LegacyAddress` named `address`.
+
 ```swift
 let service = DefaultZilliqaService(network: .mainnet)
 do {
