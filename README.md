@@ -85,7 +85,8 @@ do {
 }
 ```
 
-### Combine
+### Fetch a balance with Combine
+
 ```swift
 service.combine.getBalance(for: address)
     .sink(
