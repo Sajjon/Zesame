@@ -100,7 +100,7 @@ service.combine.getBalance(for: address)
 
 ### Service methods
 
-See [ZilliqaService.swift](https://github.com/Sajjon/Zesame/blob/main/Sources/Zesame/Services/ZilliqaService.swift) for the full surface. A snapshot of the async protocol:
+See [ZilliqaService.swift](Sources/Zesame/Services/ZilliqaService.swift) for the full protocol. The excerpt below shows its asynchronous methods.
 ```swift
 public protocol ZilliqaService {
     var apiClient: APIClient { get }
