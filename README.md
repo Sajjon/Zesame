@@ -57,7 +57,7 @@ The generated [messages.pb.swift](Sources/Zesame/Models/Protobuf/messages.pb.swi
 
 ## Dependencies
 
-All dependencies live in [Package.swift](https://github.com/Sajjon/Zesame/blob/main/Package.swift):
+[Package.swift](Package.swift) declares three external dependencies.
 
 - [K1](https://github.com/Sajjon/K1) — secp256k1 key generation, ECDSA and Schnorr signatures (backed by libsecp256k1).
 - [BigInt](https://github.com/attaswift/BigInt) — arbitrary-precision integer math used across amounts and gas.
