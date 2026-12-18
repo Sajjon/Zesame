@@ -10,6 +10,8 @@ Zesame delegates signature operations to [K1](https://github.com/Sajjon/K1), whi
 
 ## Getting started
 
+The package targets iOS 16 and macOS 13 or later.
+
 Swift Package Manager resolves the dependencies when you build the package or open it in Xcode.
 
 Run the tests with compiler optimizations enabled to reduce execution time.
