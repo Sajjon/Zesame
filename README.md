@@ -101,16 +101,6 @@ public protocol ZilliqaService {
 # Explorer
 While developing it might be useful for you to use the [Zilliqa explorer](http://viewblock.io/zilliqa/)
 
-# Donate
-This SDK has been developed by the single author Alexander Cyon without paid salary in his free time - approximately **a thousand hours of work** since May 2018 ([see initial commit](https://github.com/Sajjon/Zesame/commit/d948741f3e3d38a9962cc9a23552622a303e7ff4)). 
-
-**Any donation would be much appreciated**:
-
-- ZIL: zil108t2jdgse760d88qjqmffhe9uy0nk4wvzx404t
-- BTC: 3GarsdAzLpEYbhkryYz1WiZxhtTLLaNJwo
-- ETH: 0xAB8F0137295BFE37f50b581F76418518a91ab8DB
-- NEO: AbbnnCLP26ccSnLooDDcwPLDnfXbVL5skH
-
 # License
 
 **Zesame** is released under the [MIT License](LICENSE).
