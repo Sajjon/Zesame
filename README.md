@@ -53,7 +53,7 @@ From the repository root, run the following command.
 protoc --swift_opt=Visibility=Public --swift_out=. Sources/Zesame/Models/Protobuf/messages.proto
 ```
 
-Add the generated file `messages.pb.swift` to `Models` folder.
+The generated [messages.pb.swift](Sources/Zesame/Models/Protobuf/messages.pb.swift) sits alongside the schema.
 
 # Dependencies
 All dependencies live in [Package.swift](https://github.com/Sajjon/Zesame/blob/main/Package.swift):
