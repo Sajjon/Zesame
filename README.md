@@ -12,6 +12,8 @@ Zesame delegates signature operations to [K1](https://github.com/Sajjon/K1), whi
 
 Swift Package Manager resolves the dependencies when you build the package or open it in Xcode.
 
+Run the tests with compiler optimizations enabled to reduce execution time.
+
 ```sh
 swift test -Xswiftc -O
 ```
