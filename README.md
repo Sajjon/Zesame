@@ -53,7 +53,7 @@ From the repository root, run the following command.
 protoc --swift_opt=Visibility=Public --swift_out=. Sources/Zesame/Models/Protobuf/messages.proto
 ```
 
-The generated [messages.pb.swift](Sources/Zesame/Models/Protobuf/messages.pb.swift) sits alongside the schema.
+The generated [messages.pb.swift](Sources/Zesame/Models/Protobuf/messages.pb.swift) sits alongside [messages.proto](Sources/Zesame/Models/Protobuf/messages.proto).
 
 # Dependencies
 All dependencies live in [Package.swift](https://github.com/Sajjon/Zesame/blob/main/Package.swift):
