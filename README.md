@@ -38,7 +38,7 @@ brew install swift-protobuf
 For example, to generate Swift code for a file named `my.proto`, run the following command.
 
 ```sh
-$ protoc --swift_out=. my.proto
+protoc --swift_out=. my.proto
 ```
 
 #### `SwiftProtobuf` library
