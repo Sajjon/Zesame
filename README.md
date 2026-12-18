@@ -63,7 +63,7 @@ The generated [messages.pb.swift](Sources/Zesame/Models/Protobuf/messages.pb.swi
 - [BigInt](https://github.com/attaswift/BigInt) — arbitrary-precision integer math for amounts and gas calculations.
 - [swift-protobuf](https://github.com/apple/swift-protobuf) — encoding for signed transactions.
 
-Hashing, symmetric crypto, and keystore KDFs are provided by Apple's `CryptoKit` and `CommonCrypto`, so there is no third-party crypto dependency beyond K1.
+Zesame uses Apple’s `CryptoKit` and `CommonCrypto` for hashing, symmetric encryption and keystore key derivation.
 
 # API
 ## Async/await and Combine
