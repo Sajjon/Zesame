@@ -41,7 +41,8 @@ For example, to generate Swift code for a file named `my.proto`, run the followi
 protoc --swift_out=. my.proto
 ```
 
-#### `SwiftProtobuf` library
+### SwiftProtobuf runtime
+
 In order to make use of our generated `.pb.swift` files we need to include the `SwiftProtobuf` library, which is installed through SPM.
 
 ### Use protobuf
