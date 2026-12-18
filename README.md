@@ -10,7 +10,7 @@ Zesame delegates signature operations to [K1](https://github.com/Sajjon/K1), whi
 
 ## Getting started
 
-SPM will install all dependencies, either when run from terminal, or when Xcode gets opened. To run tests it is recommended to use optimisation flag, otherwise it takes quite a bit of time to run them:
+Swift Package Manager resolves the dependencies when you build the package or open it in Xcode.
 
 ```sh
 swift test -Xswiftc -O
